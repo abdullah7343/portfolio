@@ -1,43 +1,71 @@
-let t_btn = document.querySelector("#theme-btn");
 
-let body = document.querySelector("#body");
+// let t_btn = document.querySelector("#theme-btn");
 
-let h1=document.querySelectorAll(".heading")
+// let body = document.querySelector("#body");
 
-let p=document.querySelectorAll(".paragraph")
+// let h1 = document.querySelectorAll(".heading");
 
-// page load===============
+// let p = document.querySelectorAll(".paragraph");
 
-let savedtheme=localStorage.getItem("theme");
+// let get_in_touch_btn = document.querySelectorAll("#get-in-touch-btn");
 
-if( savedtheme === "bg-gray-900"){
-    document.body.classList.add("bg-gray-900")
-    h1.forEach(function(item){
-        item.classList.add("text-slate-400")
-    });
-    p.forEach(function(item){
-        item.classList.add("text-white");
-    });
-}
 
-// click button==================
+// // page load ===============
 
-t_btn.addEventListener("click", function(){
+// let savedtheme = localStorage.getItem("theme");
 
-    document.body.classList.toggle("bg-gray-900");
-    h1.forEach(function(item){
-        item.classList.toggle("text-slate-400");
-    });
-    
-    p.forEach(function(item){
-        item.classList.toggle("text-white");
-    });
+// if (savedtheme === "bg-gray-900") {
 
-    if(document.body.classList.contains("bg-gray-900")){
-        localStorage.setItem("theme","bg-gray-900")
-    }
-    else{
-        localStorage.setItem("theme","bg-white-600")
-    }
+//     body.classList.toggle("bg-gray-900", true);
 
-});
+//     h1.forEach(function(item) {
+//         item.classList.toggle("text-slate-400", true);
+//     });
+
+//     p.forEach(function(item) {
+//         item.classList.toggle("text-white", true);
+//     });
+
+//     get_in_touch_btn.forEach(function(item) {
+//         item.classList.toggle("text-white", true);
+//     });
+
+// }
+
+
+// // click button ==================
+
+// t_btn.addEventListener("click", function() {
+
+//     body.classList.toggle("bg-gray-900");
+
+//     h1.forEach(function(item) {
+//         item.classList.toggle("text-slate-400");
+//     });
+
+//     p.forEach(function(item) {
+//         item.classList.toggle("text-white");
+//     });
+
+//     get_in_touch_btn.forEach(function(item) {
+//         item.classList.toggle("text-white");
+//     });
+
+
+//     if (body.classList.contains("bg-gray-900")) {
+
+//         localStorage.setItem("theme", "bg-gray-900");
+
+//         localStorage.setItem("get_in_touch_btn", "text-white");
+
+//     }
+
+//     else {
+
+//         localStorage.setItem("theme", "bg-white");
+
+//         localStorage.setItem("get_in_touch_btn", "text-black");
+
+//     }
+
+// });

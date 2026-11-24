@@ -3,206 +3,660 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
   <link href="/src/style.css" rel="stylesheet">
 </head>
-<body id="body" class=" p-0 m-0 box-border">
+<body id="body" class=" min-h-screen p-0 m-0 box-border">
   <!-- <nav class=" flex justify-between items-center px-20 py-6 border-2"> -->
-  <nav class="fixed top-0 left-0 w-full flex justify-between items-center px-20 py-6 bg-slate-800 border-b z-50">
-    <h1 class="text-3xl font-bold text-white"><span class=" text-blue-500"><\></span>Abu Huraira
+  <nav class=" fixed top-0 left-0 w-full flex justify-between items-center px-20 py-6 bg-slate-800 border-b border-stone-800 z-50">
+    <h1 class="text-3xl font-bold text-white transition-transform duration-300 hover:scale-102"><span class=" text-blue-500"><\></span>Abdullah AqIb
       <span class=" text-blue-500">.</span></h1>
 
     <ul class="flex gap-10 text-lg text-white">
 
-      <li><a href="#hero_section" class=" text-blue-500 hover:text-blue-700 underline">Home</a></li>
+      <li><a href="#hero_section" class=" text-2xl hover:text-blue-500 hover:underline underline-offset-8 decoration-2 transition-all duration-300">Home</a></li>
 
-      <li><a href="#about_me" class="hover:text-blue-500">About</a></li>
+      <li><a href="#about_me" class=" text-2xl hover:text-blue-500 hover:underline underline-offset-8 decoration-2 transition-all duration-300">About</a></li>
 
-      <li><a href="#skills" class="hover:text-blue-500">Skills</a></li>
+      <li><a href="#skills" class=" text-2xl hover:text-blue-500 hover:underline underline-offset-8 decoration-2 transition-all duration-300">Skills</a></li>
 
-      <li><a href="#project" class="hover:text-blue-500">Projects</a></li>
+      <li><a href="#services" class=" text-2xl hover:text-blue-500 hover:underline underline-offset-8 decoration-2 tranistion-all duration-300">Services</a></li>
 
-      <li><a href="#contact" class="hover:text-blue-500">Contact</a></li>
+      <li><a href="#project" class=" text-2xl hover:text-blue-500 hover:underline underline-offset-8 decoration-2 transition-all duration-300">Projects</a></li>
+
+      <li><a href="#contact" class=" text-2xl hover:text-blue-500 hover:underline underline-offset-8 decoration-2 transition-all duration-300">Contact</a></li>
 
     </ul>
-    <button id="theme-btn" class=" bg-blue-600 text-white px-2 py-1 rounded-2xl hover:bg-blue-700">Switch theme</button>
+
+    <div class=" p-1">
+      <ul class=" flex gap-5 text-white">
+        <li><a href="https://www.facebook.com/profile.php?id=61595386224999"><img src="public/facebook.png" alt="facebook" class=" w-10 rounded-full object-cover transition-transform duration-300 hover:scale-110 "></a></li>
+        <li><a href="https://www.linkedin.com/in/abdullah-aqib-2a56a6450/"><img src="public/linked_in.png" alt="LinkedIn" class=" w-10 rounded-full object-cover transition-transform duration-300 hover:scale-110"></a></li>
+        <li><a href="https://github.com/abdullah7343"><img src="public/Git.jpeg" alt="GitHub" class=" w-10 rounded-full object-cover transition-transform duration-300 hover:scale-110 "></a></li>
+      </ul>    
+    </div>
+
+    <!-- <button id="theme-btn" class=" bg-blue-600 text-white px-2 py-1 rounded-2xl hover:bg-blue-700">Switch theme</button> -->
+  
   </nav>
+
 
     <!-- ================= HERO SECTION ================= -->
 
-  <section id="hero_section" class=" theme-section flex justify-between items-center px-20 pt-28">
+  <section id="hero_section" class="min-h-screen theme-section flex items-center pt-20 px-20 gap-x-10">
 
   <!-- Left Side -->
 
-    <div class="w-1/2">
+    <div class=" p-10 w-1/2">
 
-      <p class="text-blue-500 text-2xl mb-3">
+      <p class="text-blue-500 text-7xl mb-3">
           Hello, I'm
       </p>
 
-      <h1 class="heading text-6xl font-bold mb-4">
-        Abu Huraira
+      <h1 class="heading text-7xl font-bold mb-4">
+        Abdullah Aqib.
       </h1>
 
-      <h2 class="text-4xl text-blue-500 font-semibold mb-6">
-        Front-End Developer
-      </h2>
+      <p class="paragraph my-10 text-2xl">
+        I help businesses stand out and grow online through strategic digital marketing and modern web development.
+        From engaging social media campaigns to high-performing, responsive websites,
+        I create digital experiences that drive results, enhance user engagement, and bring ideas to life.
 
-        <p class="paragraph my-10">
-          I build responsive, user-friendly websites using HTML, CSS, JavaScript, and Tailwind CSS.
-          I focus on creating clean designs, smooth user experiences,
-          and modern web interfaces that work seamlessly across all devices.
+      </p>
 
-        </p>
-
-      <button class="bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700">
+      <a href="#contact">
+        <button id="get-in-touch-btn" class=" border-2 border-blue-700 px-8 py-3 rounded-lg hover:bg-blue-700
+         hover:text-white mr-7 transition duration-300">
+          Get In Touch
+        </button>
+      </a>
+      <a href="#projects">
+        <button class="bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition duration-300">
 
           View Projects
 
       </button>
+      </a>
 
     </div>
 
         <!-- Right Side -->
 
-    <div class="w-1/2 flex justify-center">
+    <div class="p-10 w-1/2">
 
-      <div class="w-80 h-80 rounded-full bg-blue-600 flex justify-center items-center mt-12">
+      <div class="w-120 h-120 mx-auto rounded-full bg-blue-600 p-2 shadow-black shadow-2xl
+              transition-transform duration-300 hover:scale-105">
 
-        <img src="public/my_photo.png" alt='My Picture' class="w-80 h-80 rounded-full object-cover">
+        <img src="public/my_photo.png" alt="My Picture" class="w-full h-full rounded-full object-cover">
 
       </div>
 
     </div>
+
+    
 
   </section>
 
-  <div class="pl-20 mt-10">
-    <ul class=" flex gap-5 text-white">
-      <li><a href="https://github.com/abdullah7343" class=" hover:text-gray-400"><img src="public/Git.jpeg" alt="git" class=" w-10 rounded-full object-cover"></a></li>
-      <li><a href="#" class=" hover:text-gray-400"><img src="public/linked_in.png" alt="Git" class=" w-10 rounded-full object-cover"></a></li>
-    </ul>    
-  </div>
-
   <!-- ======= About sec ============== -->
-  <section id="about_me" class=" theme-section flex  items-center mt-5 px-15 h-150">
-    <div class=" border-white w-1/2 m-3">
-      <img src="public/my_photo.png" alt="My pic" class=" w-100 h-100 rounded-xl object-cover bg-blue-500">
+
+
+  <section id="about_me" class="bg-stone-200 min-h-screen theme-section flex  items-center pt-10  px-20">
+    <div class=" border-white w-1/2 pt-15">
+      <img src="public/About-photo.png" alt="My pic" class=" w-140 h-160 rounded-xl object-cover  bg-blue-500 transition-shadow duration-100 hover:shadow-2xl hover:shadow-black">
     </div>
-    <div class=" w-1/2">
+    <div class="w-1/2 h-160">
       <div>
-        <h1 class="heading font-bold text-3xl items-center my-5 underline">About me</h1>
+        <h1 class="heading font-bold text-5xl items-center text-blue-500 my-5">About me</h1>
       </div>
       <div>
-        <p class="paragraph">I am a Computer Science student with a passion for web development.
-          I enjoy creating clean, responsive, and user-friendly websites.
-          I love turning new ideas into real-life web pages using HTML, CSS,
-          JavaScript, and Tailwind CSS, while continuously learning and improving my skills.
-          I enjoy solving problems through code and paying attention to design details that enhance the user experience
-           My goal is to become a skilled full-stack developer and build modern,
-          high-quality web applications.
+        <p class="paragraph text-2xl py-5">I'm a Computer Science student with a passion for web development and digital marketing.
+          I enjoy building modern, responsive, and user-friendly websites using HTML, CSS, JavaScript, and Tailwind CSS.
+          I also work with WordPress to create and manage websites, focusing on clean designs, functionality, and smooth user experiences.
+
         </p>
-        <button class=" mt-25 px-10 py-2 text-white font-medium bg-blue-600 rounded-xl hover:bg-blue-700">Read more</button>
+
+        <p class="paragraph text-2xl py-5">
+          Alongside web development, I'm interested in digital marketing, including social media management, and paid advertising.
+          I enjoy exploring new technologies, learning creative strategies, and finding effective ways to help businesses grow online.
+          My goal is to combine technical and marketing skills to build meaningful digital experiences and deliver real value.
+        </p>
+        <!-- <button class=" mt-25 px-10 py-2 text-white font-medium bg-blue-600 rounded-xl hover:bg-blue-700">Read more</button> -->
       </div>
     </div>
   </section>
 <!-- ====================== Skill section ===========================-->
-  <section id="skills" class=" theme-section pt-6 h-70">
-    <div class=" justify-center text-center">
-      <h1 class="heading text-4xl font-bold">Skills</h1>
+
+
+
+
+<section id="skills" class=" min-h-screen theme-section pt-30 px-6">
+
+  <div class="max-w-7xl mx-auto">
+
+    <!-- Heading -->
+    <div class="text-center mb-5">
+
+      <h1 class="heading text-5xl text-blue-500 font-bold">
+        Skills & Expertise
+      </h1>
+
+      <p class="text-gray-600 max-w-xl mx-auto mt-5 text-base leading-7">
+        I combine creativity, strategy, and technology to help
+        businesses build a strong digital presence through modern
+        web development digital marketing.
+      </p>
+
     </div>
 
-    <div class="flex items-center justify-between px-50 py-7">
+    <!-- Skills Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
 
-      <div class=" w-20 h-30 rounded-2xl bg-slate-900 border">
-        <img src="public/html.png" alt="pic" class=" bg-blue-500 rounded-2xl h-20 object-cover">
-        <h2 class=" text-gray-200 justify-center text-center pt-1" >HTML</h2>
+      <!-- HTML -->
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-2
+                  transition-all duration-300">
+        <div class="w-16 h-16 bg-orange-50 rounded-xl flex items-center
+                    justify-center mb-5">
+          <img src="public/html.png" alt="HTML5"
+               class="w-12 h-12 object-contain">
+        </div>
+        <h2 class="text-xl font-bold text-gray-900 mb-3">HTML5</h2>
+        <p class="text-gray-600 text-sm leading-6">
+          Building structured and accessible website layouts using HTML5.
+        </p>
       </div>
-      
-      <div class=" w-20 h-30 rounded-2xl bg-slate-900 border">
-        <img src="public/css.jpeg" alt="pic" class=" bg-blue-500 rounded-2xl h-20 object-cover">
-        <h2 class=" text-gray-200 justify-center text-center pt-1" >CSS</h2>
+
+      <!-- CSS -->
+      <div class="bg-white border border-gray-200 rounded-2xl p-6
+                  shadow-sm hover:shadow-xl hover:-translate-y-2
+                  transition-all duration-300">
+        <div class="w-16 h-16 bg-blue-50 rounded-xl flex items-center
+                    justify-center mb-5">
+          <img src="public/css.jpeg" alt="CSS3"
+               class="w-12 h-12 object-contain">
+        </div>
+        <h2 class="text-xl font-bold text-gray-900 mb-3">CSS3</h2>
+        <p class="text-gray-600 text-sm leading-6">
+          Designing attractive and responsive websites with modern styling.
+        </p>
       </div>
-      
-      <div class=" w-20 h-30 rounded-2xl bg-slate-900 border">
-        <img src="public/js.png" alt="pic" class=" bg-blue-500 rounded-2xl h-20 object-cover">
-        <h2 class=" text-gray-200 justify-center text-center pt-1" >Js</h2>
+
+      <!-- JavaScript -->
+      <div class="bg-white border border-gray-200 rounded-2xl p-6
+                  shadow-sm hover:shadow-xl hover:-translate-y-2
+                  transition-all duration-300">
+        <div class="w-16 h-16 bg-yellow-50 rounded-xl flex items-center
+                    justify-center mb-5">
+          <img src="public/js.png" alt="JavaScript"
+               class="w-12 h-12 object-contain">
+        </div>
+        <h2 class="text-xl font-bold text-gray-900 mb-3">JavaScript</h2>
+        <p class="text-gray-600 text-sm leading-6">
+          Adding interactive elements and dynamic functionality to websites.
+        </p>
       </div>
-      
-      <div class="  w-20 h-30 rounded-2xl bg-slate-900 border">
-        <img src="public/tailwind.jpeg" alt="pic" class=" bg-blue-500 rounded-2xl h-20 object-cover">
-        <h2 class=" text-gray-200 justify-center text-center pt-1" >Tailwind</h2>
+
+      <!-- Tailwind -->
+      <div class="bg-white border border-gray-200 rounded-2xl p-6
+                  shadow-sm hover:shadow-xl hover:-translate-y-2
+                  transition-all duration-300">
+        <div class="w-16 h-16 bg-cyan-50 rounded-xl flex items-center
+                    justify-center mb-5">
+          <img src="public/tailwind.jpeg" alt="Tailwind CSS"
+               class="w-12 h-12 object-contain">
+        </div>
+        <h2 class="text-xl font-bold text-gray-900 mb-3">Tailwind CSS</h2>
+        <p class="text-gray-600 text-sm leading-6">
+          Creating modern and responsive interfaces with utility-first CSS.
+        </p>
       </div>
+
+      <!-- Meta Ads -->
+      <div class="bg-white border border-gray-200 rounded-2xl p-6
+                  shadow-sm hover:shadow-xl hover:-translate-y-2
+                  transition-all duration-300">
+        <div class="w-16 h-16 bg-blue-50 rounded-xl flex items-center
+                    justify-center mb-5">
+          <img src="public/metta.jpeg" alt="Meta Ads"
+               class="w-12 h-12 object-contain">
+        </div>
+        <h2 class="text-xl font-bold text-gray-900 mb-3">Meta Ads</h2>
+        <p class="text-gray-600 text-sm leading-6">
+          Creating Facebook and Instagram ad campaigns for brand awareness
+          and lead generation.
+        </p>
+      </div>
+
+      <!-- TikTok Ads -->
+      <div class="bg-white border border-gray-200 rounded-2xl p-6
+                  shadow-sm hover:shadow-xl hover:-translate-y-2
+                  transition-all duration-300">
+        <div class="w-16 h-16 bg-gray-100 rounded-xl flex items-center
+                    justify-center mb-5">
+          <img src="public/tiktok-ads.png" alt="TikTok Ads"
+               class="w-12 h-12 object-contain">
+        </div>
+        <h2 class="text-xl font-bold text-gray-900 mb-3">TikTok Ads</h2>
+        <p class="text-gray-600 text-sm leading-6">
+          Developing creative video advertising campaigns to reach
+          relevant TikTok audiences.
+        </p>
+      </div>
+
+      <!-- Google Ads -->
+      <div class="bg-white border border-gray-200 rounded-2xl p-6
+                  shadow-sm hover:shadow-xl hover:-translate-y-2
+                  transition-all duration-300">
+        <div class="w-16 h-16 bg-green-50 rounded-xl flex items-center
+                    justify-center mb-5">
+          <img src="public/google-ads-logo.png" alt="Google Ads"
+               class="w-12 h-12 object-contain">
+        </div>
+        <h2 class="text-xl font-bold text-gray-900 mb-3">Google Ads</h2>
+        <p class="text-gray-600 text-sm leading-6">
+          Creating targeted search campaigns to connect businesses
+          with potential customers.
+        </p>
+      </div>
+
+      <!-- WordPress -->
+      <div class="bg-white border border-gray-200 rounded-2xl p-6
+                  shadow-sm hover:shadow-xl hover:-translate-y-2
+                  transition-all duration-300">
+        <div class="w-16 h-16 bg-indigo-50 rounded-xl flex items-center
+                    justify-center mb-5">
+          <img src="public/wordpress.png" alt="WordPress"
+               class="w-12 h-12 object-contain">
+        </div>
+        <h2 class="text-xl font-bold text-gray-900 mb-3">WordPress</h2>
+        <p class="text-gray-600 text-sm leading-6">
+          Building and customizing websites using WordPress themes
+          and plugins.
+        </p>
+      </div>
+
     </div>
-  </section>
+
+  </div>
+
+</section>
+
+<!-- ==========================SErvices=========================== -->
+
+
+<section id="services" class="min-h-screen bg-stone-200 theme-section pt-30 px-6">
+  <div class=" max-w-7xl mx-auto">
+
+    <!-- Heading -->
+    <div class=" text-center mb-10">
+      <h1 class="heading text-5xl text-blue-500 font-bold">
+        Services
+      </h1>
+      <p class="text-gray-600 mt-3">
+        Professional digital solutions to grow your business.
+      </p>
+    </div>
+
+    <!-- Services Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+      <!-- Card 1 -->
+      <div class="service-card bg-white p-7 rounded-2xl shadow-md
+                  transition-all duration-500 hover:-translate-y-2
+                  hover:shadow-xl">
+        <div class="text-4xl mb-5">🌐</div>
+        <h2 class="text-xl font-bold mb-3">Website Design & Development</h2>
+        <p class="text-gray-600 leading-relaxed mb-6">
+          Modern, responsive and professional websites designed
+          to build your online presence.
+        </p>
+        <a href="#contact" class="text-blue-500 font-semibold hover:text-blue-700">
+          Get in Touch →
+        </a>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="service-card bg-white p-7 rounded-2xl shadow-md
+                  transition-all duration-500 hover:-translate-y-2
+                  hover:shadow-xl">
+        <div class="text-4xl mb-5">📢</div>
+        <h2 class="text-xl font-bold mb-3">Google Ads</h2>
+        <p class="text-gray-600 leading-relaxed mb-6">
+          Target potential customers through strategic Google
+          advertising campaigns.
+        </p>
+        <a href="#contact" class="text-blue-500 font-semibold hover:text-blue-700">
+          Get in Touch →
+        </a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="service-card bg-white p-7 rounded-2xl shadow-md
+                  transition-all duration-500 hover:-translate-y-2
+                  hover:shadow-xl">
+        <div class="text-4xl mb-5">📱</div>
+        <h2 class="text-xl font-bold mb-3">Meta Ads</h2>
+        <p class="text-gray-600 leading-relaxed mb-6">
+          Reach the right audience and generate leads through
+          Facebook and Instagram advertising.
+        </p>
+        <a href="#contact" class="text-blue-500 font-semibold hover:text-blue-700">
+          Get in Touch →
+        </a>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="service-card bg-white p-7 rounded-2xl shadow-md
+                  transition-all duration-500 hover:-translate-y-2
+                  hover:shadow-xl">
+        <div class="text-4xl mb-5">🎯</div>
+        <h2 class="text-xl font-bold mb-3">TikTok Ads</h2>
+        <p class="text-gray-600 leading-relaxed mb-6">
+          Promote your brand with engaging TikTok ad campaigns
+          that connect with your audience.
+        </p>
+        <a href="#contact" class="text-blue-500 font-semibold hover:text-blue-700">
+          Get in Touch →
+        </a>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="service-card bg-white p-7 rounded-2xl shadow-md
+                  transition-all duration-500 hover:-translate-y-2
+                  hover:shadow-xl">
+        <div class="text-4xl mb-5">⚙️</div>
+        <h2 class="text-xl font-bold mb-3">WordPress Development</h2>
+        <p class="text-gray-600 leading-relaxed mb-6">
+          Build and customize WordPress websites according
+          to your business needs.
+        </p>
+        <a href="#contact" class="text-blue-500 font-semibold hover:text-blue-700">
+          Get in Touch →
+        </a>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="service-card bg-white p-7 rounded-2xl shadow-md
+                  transition-all duration-500 hover:-translate-y-2
+                  hover:shadow-xl">
+        <div class="text-4xl mb-5">📊</div>
+        <h2 class="text-xl font-bold mb-3">Social Media Management</h2>
+        <p class="text-gray-600 leading-relaxed mb-6">
+          Manage your social media presence with consistent
+          content and strategic planning.
+        </p>
+        <a href="#contact" class="text-blue-500 font-semibold hover:text-blue-700">
+          Get in Touch →
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
 <!--========================= Project section ==========================-->
-  <section id="project" class=" theme-section h-150 px-20 py-5">
-    <div class="heading text-4xl font-bold text-center justify-center">
-      Projects
-    </div>
-    <div>
-      <div class=" flex items-center justify-between pt-5 text-amber-50">
-        <div class=" w-80 h-80 bg-slate-800 rounded-3xl">
-          <img src="public/admin-dash-board.jpeg" alt="project-img" class=" bg-blue-500 h-50 rounded-3xl object-cover">
-          <p class="p-5"><span class=" font-bold text-2xl">Admin Dashboard</span>
-            Clean dashboard UI using Tailwind CSS with responsive cards and charts layout.
-          </p>
-        </div>
 
-        <div class=" w-80 h-100 bg-slate-800 rounded-3xl">
-          <img src="public/restront.jpeg" alt="project-img" class=" bg-blue-500 h-65 rounded-3xl object-cover">
-          <p class="p-5"><span class=" font-bold text-2xl">E-Commerce Website</span>
-            Responsive online shopping website with beautiful product cards and modern layout.
-          </p>
-        </div>
 
-        <div class=" w-80 h-80 bg-slate-800 rounded-3xl">
-          <img src="public/portfolio.jpeg" alt="project-img" class=" bg-blue-500 h-50 rounded-3xl object-cover">
-          <p class="p-5"><span class=" font-bold text-2xl">Portfolio Website</span>
-            A modern responsive personal portfolio website built using HTML and Tailwind CSS.
-          </p>
-        </div>
+  
+
+<section id="projects" class="min-h-screen theme-section px-6 md:px-12 lg:px-20 py-16">
+
+  <!-- Heading -->
+  <div class="text-center mb-12">
+    <h2 class="text-4xl font-bold heading">
+      My Projects
+    </h2>
+    <p class="text-gray-400 mt-3">
+      Explore my work and creative projects.
+    </p>
+  </div>
+
+  <!-- Project Cards -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <!-- Portfolio Website -->
+    <a href="projects/portfolio.html"
+       class="group block bg-stone-400 text-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+
+      <img src="public/portfolio image.png"
+           alt="Portfolio Website"
+           class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500">
+
+      <div class="p-6">
+        <h3 class="text-2xl font-bold mb-3">
+          Portfolio Website
+        </h3>
+
+        <p class="text-gray-300 leading-relaxed">
+          A modern and responsive personal portfolio website built using HTML and Tailwind CSS.
+        </p>
+
+        <span class="inline-block mt-5  font-semibold">
+          View Project →
+        </span>
       </div>
-    </div>
-    <div class=" flex mt-10 justify-center">
-      <button class=" px-10 py-3 rounded-2xl bg-slate-400 hover:bg-slate-500 text-l">View projects</button>       
-    </div>
-  </section>
+    </a>
+
+
+<!-- Quiz Website -->
+<a href="projects/quiz-website.html"
+   class="group block bg-stone-400 text-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+
+  <img src="public/Quiz app.png"
+       alt="Quiz Website"
+       class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500">
+
+  <div class="p-6">
+    <h3 class="text-2xl font-bold mb-3">
+      Quiz Website
+    </h3>
+
+    <p class="text-gray-300 leading-relaxed">
+      An interactive quiz website featuring multiple-choice questions, score tracking and a user-friendly interface.
+    </p>
+
+    <span class="inline-block mt-5 font-semibold">
+      View Project →
+    </span>
+  </div>
+</a>
+
+
+    <!-- Social Media Marketing -->
+    <a href="projects/social-media-marketing.html"
+       class="group block bg-stone-400 text-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+
+      <img src="public/markiting image.jpeg"
+           alt="Social Media Marketing"
+           class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500">
+
+      <div class="p-6">
+        <h3 class="text-2xl font-bold mb-3">
+          Social Media Marketing
+        </h3>
+
+        <p class="text-gray-300 leading-relaxed">
+          A sample social media marketing project showcasing content planning, creative posts and advertising strategy.
+        </p>
+
+        <span class="inline-block mt-5  font-semibold">
+          View Project →
+        </span>
+      </div>
+    </a>
+
+  </div>
+
+</section>
+
+
+
 <!-- contact section -->
-  <section id="contact" class=" theme-section py-20 h-160">
-    <h1 class="heading text-center font-bold text-3xl">Contact <span class=" text-blue-500">me</span></h1>
-    <div class="mt-5 justify-items-center">
-      <form class=" w-130 h-120 p-5 rounded-3xl bg-slate-600 text-white">
-        <div>
-          <input type="text" placeholder="First_name" class=" w-80 py-1 px-1 border border-gray-500">
-        </div>
-        <br>
-        <div>
-          <input type="text" placeholder="Last_name" class=" w-80 py-1 px-1 border border-gray-500">
-        </div>
-        <br>
-        <div>
-          <input type="email" placeholder="Enter email" class=" w-80 py-1 px-1 border border-gray-500">
-        </div>
-        <br>
-        <textarea rows="6" placeholder=" Type your Message" class=" w-full mt-5 border border-gray-500"></textarea>
-        <div class=" flex justify-end">
-          <button class=" mt-7 px-7 py-2 rounded-2xl bg-slate-400 hover:bg-slate-500 text-l">Sent message</button>
-        </div>
-      </form>
+
+<section id="contact" class="min-h-screen bg-stone-200 theme-section pt-40 px-6">
+
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+
+    <!-- LEFT SIDE -->
+
+    <div class="">
+
+    <!-- Heading -->
+      <h1 class="heading text-5xl font-bold mb-5">
+        Contact <span class="text-blue-500">US</span>
+      </h1>
+
+    <!-- Description -->
+      <p class=" text-gray-600 mb-10">
+        Have a project in mind? Let's connect and work together
+        to bring your ideas to life.
+      </p>
+
+    <!-- Email -->
+      <div class="mb-7">
+        <h3 class="text-lg font-bold text-gray-800">✉ Email</h3>
+        <p class="text-gray-600 mt-1">abdullahaqib45@gmail.com</p>
+      </div>
+
+    <!-- Phone -->
+      <div class="mb-7">
+        <h3 class="text-lg font-bold text-gray-800">☎ Phone</h3>
+        <p class="text-gray-600 mt-1">+923207343227</p>
+      </div>
+
+    <!-- Location -->
+      <div class="mb-7">
+        <h3 class="text-lg font-bold text-gray-800">📍 Location</h3>
+        <p class="text-gray-600 mt-1">Gujranwala, Pakistan</p>
+      </div>
+
     </div>
-  </section>
+
+
+    <!-- RIGHT SIDE: FORM -->
+    
+    <div class="bg-stone-400 text-white p-8 rounded-3xl transition duration-500 hover:-translate-y-2 hover:shadow-2xl">
+
+      <form action="https://formsubmit.co/YOUR_EMAIL@gmail.com" method="POST" class="space-y-5">
+
+    <!-- Email Settings
+        <input type="hidden" name="_subject" value="New Contact Form Message - Oakline Digital">
+        <input type="hidden" name="_template" value="table"> -->
+
+    <!-- First Row -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+
+          <div>
+            <label class="block mb-2 font-semibold text-gray-800">First Name</label>
+            <input type="text" name="First Name" required
+              placeholder="Enter first name"
+              class="w-full p-3 rounded-lg bg-white text-gray-800 border border-slate-600 outline-none focus:border-blue-500">
+          </div>
+
+          <div>
+            <label class="block mb-2 font-semibold text-gray-800">Last Name</label>
+            <input type="text" name="Last Name" required
+              placeholder="Enter last name"
+              class="w-full p-3 rounded-lg bg-white text-gray-800 border border-slate-600 outline-none focus:border-blue-500">
+          </div>
+
+        </div>
+
+    <!-- Second Row -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+
+          <div>
+            <label class="block mb-2 font-semibold text-gray-800">Email Address</label>
+            <input type="email" name="Email" required
+              placeholder="Enter your email"
+              class="w-full p-3 rounded-lg bg-white text-gray-800 border border-slate-600 outline-none focus:border-blue-500">
+          </div>
+
+          <div>
+            <label class="block mb-2 font-semibold text-gray-800">Phone Number</label>
+            <input type="tel" name="Phone"
+              placeholder="Enter phone number"
+              class="w-full p-3 rounded-lg bg-white text-gray-800 border border-slate-600 outline-none focus:border-blue-500">
+          </div>
+
+        </div>
+
+      <!-- Message -->
+        <div>
+          <label class="block mb-2 font-semibold text-gray-800">Your Message</label>
+          <textarea name="Message" rows="6" required
+            placeholder="Write your message here..."
+            class="w-full p-3 rounded-lg bg-white text-gray-800 border border-slate-600 outline-none resize-none focus:border-blue-500"></textarea>
+        </div>
+
+      <!-- Submit Button -->
+        <div class="flex justify-end">
+          <button type="submit"
+            class="px-8 py-3 rounded-xl bg-blue-500 font-bold text-white hover:bg-blue-600 transition duration-300">
+            Send Message →
+          </button>
+        </div>
+
+      </form>
+
+    </div>
+
+
+  </div>
+
+</section>
+
+
 
   <!-- footer section -->
-  <footer class=" theme-section text-center pt-3 bg-slate-800">
-    <h1 class="text-2xl font-bold text-white"><span class=" text-blue-500"><\></span>Abu Huraira
-      <span class=" text-blue-500">.</span>
-    </h1>
-    <div class=" flex justify-center text-white py-3">
-      <a href="#" class=" hover:text-gray-300"> Ⓜ️ admin@gmail.com</a>
-      <a href="#" class=" hover:text-gray-300 ml-5 pl-5">📞 +92**********</a>
-      <h5 class=" text-l text-white pl-5">Location: Gujranwala, pakistan</h5>
+
+<footer class="min-h-45 theme-section bg-slate-800 px-6 py-8">
+
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row
+              items-center justify-between gap-6">
+
+    <!-- Left: Name -->
+    <div>
+      <h1 class="text-4xl font-bold text-white">
+        <span class="text-blue-500"><\></span>
+        Abdullah Aqib
+        <span class="text-blue-500">.</span>
+      </h1>
     </div>
-  </footer>
+
+    <!-- Center: Contact Details -->
+    <!-- Email -->
+      <div class="mb-7">
+        <h3 class="text-lg font-bold  text-white">✉ Email</h3>
+        <p class=" text-white mt-1">abdullahaqib45@gmail.com</p>
+      </div>
+
+    <!-- Phone -->
+      <div class="mb-7">
+        <h3 class="text-lg font-bold  text-white">☎ Phone</h3>
+        <p class=" text-white mt-1">+923207343227</p>
+      </div>
+
+    <!-- Location -->
+      <div class="mb-7">
+        <h3 class="text-lg font-bold  text-white">📍 Location</h3>
+        <p class=" text-white mt-1">Gujranwala, Pakistan</p>
+      </div>
+
+
+    <!-- Right: Social Links -->
+    <div class=" p-1">
+      <ul class=" flex gap-5 text-white">
+        <li><a href="https://www.facebook.com/profile.php?id=61595386224999"><img src="public/facebook.png" alt="facebook" class=" w-10 rounded-full object-cover transition-transform duration-300 hover:scale-110 "></a></li>
+        <li><a href="https://www.linkedin.com/in/abdullah-aqib-2a56a6450/"><img src="public/linked_in.png" alt="LinkedIn" class=" w-10 rounded-full object-cover transition-transform duration-300 hover:scale-110"></a></li>
+        <li><a href="https://github.com/abdullah7343"><img src="public/Git.jpeg" alt="GitHub" class=" w-10 rounded-full object-cover transition-transform duration-300 hover:scale-110 "></a></li>
+      </ul>    
+    </div>
+
+  </div>
+
+</footer>
+
   <script src="dom.js"></script>
 </body>
 </html>
